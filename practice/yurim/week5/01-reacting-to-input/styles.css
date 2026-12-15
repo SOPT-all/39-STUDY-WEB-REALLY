@@ -1,0 +1,24 @@
+.background {
+  min-height: 300px;
+  padding: 32px;
+  display: grid;
+  place-items: center;
+  background-color: white;
+}
+
+.background--active {
+  background-color: #d8c8ff;
+}
+
+.picture {
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 8px solid transparent;
+  cursor: pointer;
+}
+
+.picture--active {
+  border-color: #7950c7;
+}
